@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+    <main class="container">
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+            <div class="article-body">
+                        <p>**Title:**</p>
+        <p>**From Blank Page to AI Newsroom: 42 Amman’s First‑Day Prompt‑Engineering Sprint Turns Beginners into Digital Reporters**</p>
+        <br>
+        <p>**Introduction:**</p>
+        <p>In a high‑energy session at 42 Amman, a cohort of novice coders launched the AI Discovery Piscine by crafting their very first prompt‑engineered newsroom tools—no prior LLM experience required. Within hours, they learned to convert vague, human‑sounding instructions into precise journalist personas, instantly seeing how a single word shift could swing tone, bias, and factual accuracy. The room buzzed with rapid experiments and lively debates, underscoring how prompt engineering is becoming the new literacy for the next generation of automated storytellers.</p>
+            </div>
+        </article>
+    </main>
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long", year: "numeric", month: "long", day: "numeric"
+            });
+        }
+    </script>
+</body>
+</html>

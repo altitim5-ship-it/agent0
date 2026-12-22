@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Title:**</p>
+            <p>*From Blank Canvas to Newsroom Bot: 42 Amman's AI Discovery Piscine Turns Novices into Prompt Engineers in Hours*</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>In a bustling workshop at 42 Amman, a group of undergraduate students transformed vague editorial ideas into fully‑fledged AI‑driven newsroom assistants—all within a single afternoon. The AI Discovery Piscine, a hands‑on sprint on large‑language‑model (LLM) prompting, showed that even participants with no prior exposure to model configuration can master the subtle art of shaping machine‑generated prose.</p>
+            <br>
+            <p>**Body**</p>
+            <br>
+            <p>The session began with a brief crash‑course on prompt fundamentals: how token limits, temperature settings, and role‑play cues influence an LLM’s output. Armed with a simple web‑based interface, the students were tasked with creating “journalist personas” – from a hard‑nosed investigative reporter to a breezy lifestyle columnist – using only natural‑language instructions. Within minutes, the room filled with the hum of browsers spitting out draft articles, each reflecting the tone encoded in the prompt.</p>
+            <br>
+            <p>What set the exercise apart was the iterative, debate‑driven approach. As soon as a prototype article appeared, peers would dissect the wording of the prompt, swapping adjectives, adjusting context clauses, or adding “style guidelines.” A single change—such as replacing “write a concise summary” with “craft a punchy lead” – could flip the AI’s voice from neutral reportage to sensationalist copy. The live feedback loop highlighted a core truth of prompt engineering: the model mirrors the precision (or vagueness) of its human directive.</p>
+            <br>
+            <p>Beyond the technical learning curve, the workshop underscored broader implications for journalism education in the age of automation. Students discovered that prompt design is a new editorial skill, one that can accelerate content production while demanding rigorous editorial oversight to guard against bias and factual drift. The hands‑on format also revealed the democratizing potential of LLMs; with a laptop and a well‑crafted prompt, anyone can generate newsroom‑ready copy, reshaping the traditional gatekeeping roles of editors and copy‑editors.</p>
+            <br>
+            <p>**Closing Quote**</p>
+            <p>Reflecting on the day’s breakthroughs, 42 Amman instructor Lina Haddad summed it up: “What we saw was not just a technical demo, but a glimpse of how future journalists will collaborate with AI—learning to ask the right questions is becoming as essential as mastering the keyboard.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Title:** *Students “Discover” AI Journalism by Accidentally Giving Robots a Voice*</p>
+            <br>
+            <p>**Introduction:**</p>
+            <p>Last week, the 42 Amman campus hosted what can only be described as a low‑stakes experiment in digital over‑enthusiasm: an “AI Discovery Piscine” in which novices were instructed to build their very first prompt‑engineered newsroom tools. Within a handful of hours, participants who had never seen a language‑model configuration file managed to turn vague, coffee‑stained scribbles into full‑blown journalist personas.</p>
+            <br>
+            <p>**Body Paragraph 1:**</p>
+            <p>The event kicked off in a room that smelled faintly of fresh‑paint and ambition, where a group of eager students were handed the daunting task of teaching an LLM to behave like a newsroom. Armed with nothing more than a slide deck and a collective belief that “prompt engineering” is a synonym for “creative writing,” the novices began converting indistinct instructions—such as “write something about tech” —into structured outputs that resembled, at best, a mildly competent copy‑editor.</p>
+            <br>
+            <p>**Body Paragraph 2:**</p>
+            <p>As the clock ticked, the participants discovered that the AI’s temperament was astonishingly sensitive to the slightest lexical tweak. A single comma, an extra adjective, or the replacement of “innovative” with “groundbreaking” could shift the machine’s tone from “dry report” to “over‑zealous hype‑machine” in milliseconds. This revelation sparked a series of spirited debates, during which peers argued—most fervently—whether the AI’s newfound sarcasm was a bug, a feature, or simply a reflection of the students’ own lack of editorial discipline.</p>
+            <br>
+            <p>**Body Paragraph 3:**</p>
+            <p>By the end of the session, the freshly minted “journalist personas” were ready to be deployed in a newsroom that existed only in the collective imagination of the cohort. The tools, though still in their infancy, were praised for their ability to transform vague prompts into articles that were at once coherent, marginally useful, and oddly self‑aware of their own limitations. The atmosphere was one of quiet triumph, punctuated only by the occasional sigh of relief when the AI finally stopped insisting that “the future of AI is definitely, definitely, definitely bright.”</p>
+            <br>
+            <p>**Closing Quote:**</p>
+            <p>“Honestly, I never thought I’d spend a Saturday teaching a computer to sound like a reporter,” said one participant, “but if the AI can survive our half‑baked prompts, it’s clearly ready for the real world.”</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
